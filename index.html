@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pong - Gerardo Daniel Aldana Leiva</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <div id="cover">
+        <h1>Pong Game</h1>
+        <h2 id="playerName">Gerardo Daniel Aldana Leiva</h2>
+        <button id="startButton">Comenzar Juego</button>
+    </div>
+    <canvas id="pong" width="800" height="400"></canvas>
+    <div id="score"></div>
+    <div id="gameOver"></div>
+    
+    <!-- Sonidos -->
+    <audio id="collisionSound" src="sonido/choquePelota.mp3" preload="auto"></audio>
+    <audio id="backgroundMusic" loop src="sonido/backgroundSound.mp3" preload="auto"></audio>
+    
+    <script src="juego.js"></script>
+</body>
+</html>
